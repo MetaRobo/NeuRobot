@@ -1,4 +1,4 @@
-<p align="center"><img src="./neurobot-logo.svg" width="135" alt="NeuRobot logo"></p>
+<p align="center"><img src="./neurobot-logo.webp" width="135" alt="NeuRobot logo"></p>
 
 <h1 align="center">NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop</h1>
 
@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="https://metarobo.github.io/NeuRobot/"><img src="https://img.shields.io/badge/NeuRobot-Project_Page-yellow" alt="NeuRobot project page"></a>
-  <a title="arXiv link to be added"><img src="https://img.shields.io/badge/NeuRobot-arXiv-b31b1b" alt="NeuRobot on arXiv"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
+  <a href="#overview"><img src="https://img.shields.io/badge/NeuRobot-Project_Overview-yellow" alt="NeuRobot project overview"></a>
+  <img src="https://img.shields.io/badge/arXiv-Link_unavailable-b31b1b" alt="arXiv link unavailable">
+  <img src="https://img.shields.io/badge/License-Not_specified-lightgrey" alt="License not specified">
 </p>
 
 ## Overview
