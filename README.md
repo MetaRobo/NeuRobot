@@ -6,9 +6,9 @@ NeuRobot lets a robot discover what to practice and evolve its manipulation poli
 
 ## Highlights
 
-- **A general paradigm for policy evolution.** NeuRobot separates task proposal and verification from policy learning, allowing architectures such as OpenVLA and π₀ to share the same practice loop. Verified outcomes provide rewards for reinforcement learning in simulation, while verified successes supply training examples for supervised fine-tuning on a physical robot. Evaluations include open-ended instructions in simulation and out-of-distribution scenes on hardware.
-- **Fully autonomous practice.** The robot generates its own practice instructions and training feedback, so practice can continue without additional human demonstrations, labels, or scene-specific reward rules.
-- **Scene-grounded proposal and completion-aware verification.** The proposer ties each instruction to the objects at hand. For a placement task, the verifier checks both which object the robot moved and whether it reached the intended destination.
+- **Self-discovery-driven policy evolution.** Given a vague goal, the proposer identifies a feasible manipulation task from the objects in the current scene. The robot practices the tasks it discovers and uses that experience to update its manipulation policy.
+- **Fully autonomous practice.** The verifier examines each attempt and its outcome to judge whether the robot completed the proposed task. These judgments supply the feedback for learning without additional human demonstrations, manual labels, or scene-specific reward rules.
+- **A general paradigm for robot policy self-improvement.** NeuRobot separates task proposal and verification from policy learning. The same loop supports reinforcement learning with OpenVLA and π₀ in simulation and supervised fine-tuning with π₀.₅ on a physical robot. Evaluations span open-ended instructions and out-of-distribution scenes.
 
 ## Code Availability
 
