@@ -110,21 +110,13 @@
     <header class="section-header">
       <div class="eyebrow">Overview</div>
       <h2 id="overview-title">Policy evolution paradigms</h2>
-      <p>NeuRobot lets a robot discover what to practice and evolve its manipulation policy through a <strong>propose–act–verify–improve</strong> cognitive loop. Given a vague goal such as sorting, the <strong>proposer</strong> looks at the scene and decides what to move and where it should go. After the robot acts, the <strong>verifier</strong> reviews the attempt and judges whether the robot carried out the task. That judgment guides the policy update for the next round of autonomous practice.</p>
+      <p>Harness evolution refines task decomposition and skill selection around a fixed policy. Policy evolution updates the policy parameters using interaction data.</p>
     </header>
-    <p class="reading concept-text">Harness evolution refines task decomposition and skill selection around a fixed policy. Policy evolution updates the policy parameters using interaction data. Task-constrained methods train on predefined instructions or tasks drawn from a fixed library. Supervision-constrained methods assess success using scene-specific rules or value models trained on human labels. NeuRobot implements cognitive policy self-evolution that proposes tasks from the current scene and verifies their completion from visual trajectories.</p>
+    <p class="reading concept-text">Task-constrained methods train on predefined instructions or tasks drawn from a fixed library. Supervision-constrained methods assess success using scene-specific rules or value models trained on human labels. NeuRobot implements cognitive policy self-evolution that proposes tasks from the current scene and verifies their completion from visual trajectories.</p>
     <figure class="research-figure">
       <a href="assets/figures/overview.webp" aria-label="Open the full-resolution NeuRobot overview"><img src="assets/figures/overview.webp" width="2048" height="1363" loading="lazy" alt="The top row compares task-constrained, supervision-constrained, and cognitive policy self-evolution. The lower panels show policy success rates in simulation and on hardware, and how the verifier distinguishes correct from incorrect object placement."></a>
       <figcaption><strong>Policy self-evolution.</strong> NeuRobot updates the robot's internal manipulation policy via a fully autonomous practice loop.</figcaption>
     </figure>
-    <section class="reading" aria-labelledby="highlights-title">
-      <h3 id="highlights-title">Highlights</h3>
-      <ul class="concept-text">
-        <li><strong>Self-discovery-driven policy evolution.</strong> Given a vague goal, the proposer identifies feasible manipulation tasks in the current scene. The robot practices these tasks and uses that experience to evolve its manipulation policy.</li>
-        <li><strong>Fully autonomous practice.</strong> The robot generates its own practice tasks and training feedback, so it can continue practicing without additional human demonstrations, labels, or scene-specific reward rules.</li>
-        <li><strong>A general paradigm for robot policy self-improvement.</strong> NeuRobot separates task proposal and verification from policy learning. The same loop supports diverse policy architectures (e.g., OpenVLA, OpenVLA-OFT, π₀, and π₀.₅) and learning strategies, including reinforcement learning and supervised fine-tuning. We use it in ManiSkill and RoboTwin simulations and on a physical robot. Evaluations span open-ended instructions and out-of-distribution scenes.</li>
-      </ul>
-    </section>
   </div></section>
   <section class="section" id="method" aria-labelledby="method-title"><div class="wrap">
     <header class="section-header">
