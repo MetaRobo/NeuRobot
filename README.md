@@ -16,7 +16,7 @@
 <p align="center">
   <a title="Project page link to be added"><img src="https://img.shields.io/badge/NeuRobot-Project_Page-yellow" alt="NeuRobot project page"></a>
   <a title="arXiv link to be added"><img src="https://img.shields.io/badge/NeuRobot-arXiv-b31b1b" alt="NeuRobot on arXiv"></a>
-  <img src="https://img.shields.io/badge/License-Not_specified-lightgrey" alt="License not specified">
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
 </p>
 
 ## Overview
