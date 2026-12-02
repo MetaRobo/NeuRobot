@@ -2,12 +2,13 @@
 
 ## Overview
 
-NeuRobot lets a robot decide what to practice and learn from its own attempts. Given a broad goal such as sorting objects, a vision-language model inspects the scene and proposes a task involving the objects it sees. The robot attempts the task, and the same model reviews the attempt to judge whether the robot completed the instruction.
+NeuRobot lets a robot discover what to practice and evolve its manipulation policy through a **propose–act–verify–improve** cognitive loop. Given a vague goal such as “sort these objects,” the **proposer** looks at the scene and decides what to move and where it should go. After the robot acts, the **verifier** reviews the attempt and judges whether the robot carried out the instruction. That judgment guides the policy update for the next round of practice.
 
 ## Highlights
 
-- **Visual verification.** The verifier checks each attempt twice using frames from the beginning, middle, and end of the motion. If the two judgments disagree, the attempt is excluded from training.
-- **Policy updates.** In simulation, verified outcomes provide rewards for reinforcement learning. On a physical robot, the policy learns from its own verified successes through supervised fine-tuning.
+- **Self-discovery-driven policy evolution.** Experience from self-discovered tasks updates the manipulation policy directly. The framework supports different policy architectures and both reinforcement learning and supervised fine-tuning.
+- **Fully autonomous practice.** The robot generates its own practice instructions and training feedback, so practice can continue without additional human demonstrations, labels, or scene-specific reward rules.
+- **Scene-grounded proposal and completion-aware verification.** The proposer ties each instruction to the objects at hand. For a placement task, the verifier checks both which object the robot moved and whether it reached the intended destination.
 
 ## Code Availability
 
