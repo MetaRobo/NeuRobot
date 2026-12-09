@@ -3,8 +3,8 @@
 <h1 align="center">NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop</h1>
 
 <p align="center">
-  Huaiyuan Xu<sup>1</sup>, Junliang Chen<sup>1</sup>, Yixiong Jing<sup>2</sup>, Hao LU<sup>4</sup>, Sixu Lin<sup>5</sup>,<br>
-  Xuebin Sun<sup>6</sup>, Yi Wang<sup>1</sup>, Brian Sheil<sup>2,3</sup>, Guangming Wang<sup>2,3</sup>, Lap-Pui Chau<sup>1</sup>
+  Huaiyuan Xu<sup>1,♢</sup>, Junliang Chen<sup>1,♢,✉︎</sup>, Yixiong Jing<sup>2</sup>, Hao LU<sup>4</sup>, Sixu Lin<sup>5</sup>,<br>
+  Xuebin Sun<sup>6</sup>, Yi Wang<sup>1</sup>, Brian Sheil<sup>2,3</sup>, Guangming Wang<sup>2,3</sup>, Lap-Pui Chau<sup>1,✉︎</sup>
 </p>
 
 <p align="center">
@@ -12,6 +12,8 @@
   <sup>3</sup> <a href="https://www.universityofgalway.ie/">University of Galway</a> &nbsp;·&nbsp; <sup>4</sup> <a href="https://hkust.edu.hk/">The Hong Kong University of Science and Technology</a><br>
   <sup>5</sup> <a href="https://www.cuhk.edu.cn/en">The Chinese University of Hong Kong Shenzhen</a> &nbsp;·&nbsp; <sup>6</sup> <a href="https://www.tju.edu.cn/">Tianjin University</a>
 </p>
+
+<p align="center"><sup>♢</sup> Equal contribution, <sup>✉︎</sup> Corresponding authors</p>
 
 <p align="center">
   <a href="#overview"><img src="https://img.shields.io/badge/NeuRobot-Project_Overview-yellow" alt="NeuRobot project overview"></a>
