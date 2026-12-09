@@ -16,9 +16,9 @@
 <p align="center"><sup>♢</sup> Equal contribution, <sup>✉︎</sup> Corresponding authors</p>
 
 <p align="center">
-  <a href="#overview"><img src="https://img.shields.io/badge/NeuRobot-Project_Overview-yellow" alt="NeuRobot project overview"></a>
-  <img src="https://img.shields.io/badge/arXiv-Link_unavailable-b31b1b" alt="arXiv link unavailable">
-  <img src="https://img.shields.io/badge/License-Not_specified-lightgrey" alt="License not specified">
+  <a href="https://metarobo.github.io/NeuRobot/"><img src="https://img.shields.io/badge/NeuRobot-Project_Page-yellow" alt="NeuRobot project page"></a>
+  <a href="https://arxiv.org/pdf/2612.10197v1"><img src="https://img.shields.io/badge/arXiv-2612.10197v1-b31b1b" alt="arXiv 2612.10197v1"></a>
+  <a href="https://github.com/MetaRobo/NeuRobot/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
 </p>
 
 ## Overview
