@@ -34,3 +34,17 @@ NeuRobot lets a robot discover what to practice and evolve its manipulation poli
 ## Code Availability
 
 The project code is not publicly available at this time.
+
+## BibTeX
+
+```bibtex
+@misc{xu2026neurobotselfdiscoverydrivenpolicyevolution,
+      title={NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop},
+      author={Huaiyuan Xu and Junliang Chen and Yixiong Jing and Hao Lu and Sixu Lin and Xuebin Sun and Yi Wang and Brian Sheil and Guangming Wang and Lap-Pui Chau},
+      year={2026},
+      eprint={2612.10197},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.10197},
+}
+```
